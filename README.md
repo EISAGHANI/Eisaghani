@@ -16,27 +16,11 @@ I'm a software engineer in Berlin with **4+ years of experience** building backe
 
 - 🏥 Software Engineer at **Card Assist CA GmbH**, building .NET software in German healthcare IT that connects ~200 medical facilities to the national telematics infrastructure (TI)
 - 🤖 Shipped several **LLM-based features to production**, with a focus on data protection and self-hosted models
-- 🔨 Currently building **[DocuMind AI](https://github.com/EISAGHANI/documind-ai)**, a multi-tenant RAG platform for enterprise documents
 - 🎓 M.Sc. Software Engineering, Heilbronn University (started out in geology)
 - 🌍 Working in English (C2) and German (B2)
 - 💬 Ask me about **.NET, ASP.NET Core, RAG, LLM integrations and Next.js**
 
----
 
-## Featured project
-
-### [DocuMind AI](https://github.com/EISAGHANI/documind-ai)
-
-A multi-tenant B2B platform where companies upload their PDFs, index them automatically and ask questions in plain language, with answers that cite the source document and page.
-
-- **RAG pipeline:** Voyage embeddings (1,024 dims), PostgreSQL + pgvector (HNSW index), top-8 retrieval, answers streamed via SSE
-- **Multiple LLM providers:** Claude, OpenAI and Gemini, with bring-your-own-key per tenant
-- **Multi-tenancy and security:** EF Core query filters, role-based access, encrypted API keys
-- **Stack:** .NET 10 · ASP.NET Core · Next.js · TypeScript · Tailwind CSS · Docker Compose
-
-<sub>Status: in active development</sub>
-
----
 
 ## Tech stack
 
